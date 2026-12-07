@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-08",
+  "notes": [
+    "Drug wiki, dangerous drugs, disease library and body map (offline)",
+    "Symptom check: offline + online AI that answers in your language",
+    "AI-drafted entries (Pro) with editor review",
+    "Automatic updates"
+  ],
+  "url": "https://github.com/HeriSoft/EverydayVitality/releases/download/v1.0.0/EverydayVitality-1.0.0.zip",
+  "sha256": "9426bbec15d23b92aec993f3d24d56d13cc9b0eb95435087bffb0e450c21874c",
+  "size": 15864784,
+  "sig": "f-49gdCdzhriL2nLjt0L9C3piFkqmgLcWr8Da9tdKwGLSZHtDNLoDB9fWQZ-AM92LgV17ajyqs5pxcnadidOBA"
+}
