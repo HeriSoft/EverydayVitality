@@ -1,14 +1,15 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "date": "2026-12-08",
   "notes": [
-    "Drug wiki, dangerous drugs, disease library and body map (offline)",
-    "Symptom check: offline + online AI that answers in your language",
-    "AI-drafted entries (Pro) with editor review",
-    "Automatic updates"
+    "Serious conditions tab: red warning signs, complications, sort by danger or how common",
+    "Foods tab: foods that help or should be limited, searchable by food or condition",
+    "Standard treatment path on each condition, with first-line medicines and the guideline source",
+    "Video brief on each condition: copy, export .md/.txt, translate to Vietnamese",
+    "36 conditions and 22 medicines"
   ],
-  "url": "https://github.com/HeriSoft/EverydayVitality/releases/download/v1.0.0/EverydayVitality-1.0.0.zip",
-  "sha256": "9426bbec15d23b92aec993f3d24d56d13cc9b0eb95435087bffb0e450c21874c",
-  "size": 15864784,
-  "sig": "f-49gdCdzhriL2nLjt0L9C3piFkqmgLcWr8Da9tdKwGLSZHtDNLoDB9fWQZ-AM92LgV17ajyqs5pxcnadidOBA"
+  "url": "https://github.com/HeriSoft/EverydayVitality/releases/download/v1.1.0/EverydayVitality-1.1.0.zip",
+  "sha256": "5427307c85bdee6f0c1165eb1591dc683917f4b7a048fba2249fac085e2e862b",
+  "size": 15976232,
+  "sig": "tJwVdFeK40I97LOTQkYFe_M1XTeQMgku7IddTmMZQXgq13v3HuSR8g1r9sHsEcZPOOGs_mQ58GgctAQ8A37yBg"
 }
