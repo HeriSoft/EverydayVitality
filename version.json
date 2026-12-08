@@ -1,15 +1,12 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "date": "2026-12-08",
   "notes": [
-    "Serious conditions tab: red warning signs, complications, sort by danger or how common",
-    "Foods tab: foods that help or should be limited, searchable by food or condition",
-    "Standard treatment path on each condition, with first-line medicines and the guideline source",
-    "Video brief on each condition: copy, export .md/.txt, translate to Vietnamese",
-    "36 conditions and 22 medicines"
+    "Drug wiki: 39 more medicines (61 in total), including antivirals, antifungals, allergy, sleep, thyroid, insulin, blood thinners, vitamins and skin",
+    "Conditions now link to the new medicines"
   ],
-  "url": "https://github.com/HeriSoft/EverydayVitality/releases/download/v1.1.0/EverydayVitality-1.1.0.zip",
-  "sha256": "5427307c85bdee6f0c1165eb1591dc683917f4b7a048fba2249fac085e2e862b",
-  "size": 15976232,
-  "sig": "tJwVdFeK40I97LOTQkYFe_M1XTeQMgku7IddTmMZQXgq13v3HuSR8g1r9sHsEcZPOOGs_mQ58GgctAQ8A37yBg"
+  "url": "https://github.com/HeriSoft/EverydayVitality/releases/download/v1.1.1/EverydayVitality-1.1.1.zip",
+  "sha256": "88164c322ddfb9d25f3b33395c14e6278fedaeb875f7916b46c0733a90bf6519",
+  "size": 16017898,
+  "sig": "S9A4VvhH_HR4-uSm6G4tRP8lNJo0bVvo-l1cBhvmABtymo3-gsTkMtGuxj4OYs9ClCRjh61KCOdAMtsmOjGGAA"
 }
